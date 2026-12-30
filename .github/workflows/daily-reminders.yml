@@ -1,0 +1,17 @@
+name: Daily Reminders
+
+on:
+  schedule:
+    - cron: '0 10,18 * * *'
+      timezone: 'Asia/Beirut'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reminders:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Daily reminder schedule"
