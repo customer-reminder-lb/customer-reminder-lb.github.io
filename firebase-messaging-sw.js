@@ -1,0 +1,9 @@
+importScripts("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js","https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js");
+firebase.initializeApp({
+  apiKey:"AIzaSyDTwq8m9tiX-evB5PGVrzjYYw05ALeslJc",
+  authDomain:"customer-reminder-a629d.firebaseapp.com",
+  projectId:"customer-reminder-a629d",
+  messagingSenderId:"557022421212",
+  appId:"1:557022421212:web:13c61c8bb8419bc7f8d419"
+});
+firebase.messaging();
